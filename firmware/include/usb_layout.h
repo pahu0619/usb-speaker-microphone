@@ -1,0 +1,16 @@
+/* SPDX-License-Identifier: MIT */
+#ifndef RADIOMIC_USB_LAYOUT_H
+#define RADIOMIC_USB_LAYOUT_H
+#include <stdint.h>
+enum {
+  USB_ITF_CONTROL = 0, USB_ITF_PLAYBACK = 1, USB_ITF_CAPTURE = 2, USB_ITF_HID = 3,
+  USB_EP_PLAYBACK = 0x01, USB_EP_CAPTURE = 0x81,
+  USB_EP_FEEDBACK = 0x82, USB_EP_HID = 0x83,
+  USB_FU_PLAYBACK = 2, USB_FU_CAPTURE = 5,
+  USB_PLAYBACK_PACKET_MAX = 196, USB_CAPTURE_PACKET_MAX = 98,
+  USB_CONFIG_LENGTH = 240, USB_AUDIO_FUNCTION_LENGTH = 198,
+  USB_HID_REPORT_LENGTH = 106
+};
+extern const uint8_t radiomic_configuration[USB_CONFIG_LENGTH];
+extern const uint8_t radiomic_hid_report[USB_HID_REPORT_LENGTH];
+#endif
