@@ -25,7 +25,7 @@ STM32F411CEU6とNAU88L24を使用しています。
 |[hardware/1.0.0](hardware/1.0.0)|PCB 1.0.0の回路図・基板データ|
 |[build.py](build.py)|ビルドツール|
 
-[使い方](docs/usage.md) · [ビルド](docs/build.md) · [PCB](docs/hardware.md) · [外装](docs/enclosure.md) · [ライセンス](docs/licenses.md)
+[使い方](docs/USAGE.md) · [ビルド](docs/BUILD.md) · [PCB](docs/hardware.md) · [外装](docs/ENCLOSURE.md) · [ライセンス](docs/licenses.md)
 
 ## 動作確認
 
